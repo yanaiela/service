@@ -1,3 +1,5 @@
+
+
 # Service Utils
 
 A command-line interface library for executing various utilities to help with academic service jobs such as reviewing papers.
@@ -104,7 +106,7 @@ uv run service check-pdf path/to/paper.pdf --type short
 uv run service check-pdf path/to/paper.pdf --type long
 
 # Output results as JSON
-uv run service check-pdf path/to/directory/ --json
+uv run service check-pdf path/to/directory/ --output results.json
 ```
 
 ### Example Output
